@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dixit Hardware | Quality & Trust</title>
+    <style>
+        :root {
+            --primary-orange: #f39c12;
+            --dark-blue: #1b2631;
+            --accent-red: #c0392b;
+            --light-grey: #f4f7f6;
+            --text-dark: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-grey);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=1000') center/cover;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--primary-orange);
+        }
+
+        .logo-area h1 {
+            font-size: 3.5rem;
+            color: var(--primary-orange);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .tagline {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        nav {
+            background: var(--dark-blue);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-orange);
+        }
+
+        /* Hero Section */
+        .hero-banner {
+            background: var(--primary-orange);
+            color: var(--dark-blue);
+            padding: 15px;
+            text-align: center;
+            font-weight: 900;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid var(--primary-orange);
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        /* Products Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .product-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card h3 {
+            color: var(--accent-red);
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+        .contact-box {
+            background: var(--dark-blue);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            margin-top: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            color: var(--primary-orange);
+            margin-bottom: 15px;
+        }
+
+        .cta-button {
+            background: var(--primary-orange);
+            color: var(--dark-blue);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #ddd;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .logo-area h1 { font-size: 2.2rem; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <h1>Dixit Hardware</h1>
+        <p class="tagline">"Quality & Trust..."</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero-banner">
+    Best Deals on All Hardware & Sanitary Products
+</div>
+
+<div class="container" id="products">
+    <h2 class="section-title">Our Premium Products</h2>
+    
+    <div class="product-grid">
+        <div class="product-card">
+            <h3>🎨 Paints</h3>
+            <p>Authorized Dealer of <strong>Asian Paints</strong>. High-quality emulsions and distempers.</p>
+        </div>
+        <div class="product-card">
+            <h3>🚰 Sanitary</h3>
+            <p>Premium pipes, fittings, and bathroom essentials for modern homes.</p>
+        </div>
+        <div class="product-card">
+            <h3>⚡ Power Tools</h3>
+            <p>Durable drills, grinders, and machinery for professional construction.</p>
+        </div>
+        <div class="product-card">
+            <h3>🔐 Security</h3>
+            <p>Heavy-duty brass padlocks and advanced door security systems.</p>
+        </div>
+        <div class="product-card">
+            <h3>🏗️ Hardware</h3>
+            <p>Bolts, screws, hinges, and all types of building materials.</p>
+        </div>
+        <div class="product-card">
+            <h3>🚿 Bathroom</h3>
+            <p>Elegant washbasins and stylish tap collections (Rixer & more).</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="contact">
+    <div class="contact-box">
+        <div class="contact-info">
+            <h2>Visit Our Store</h2>
+            <p><strong>Address:</strong> Barru Phaphund, Dibiyapur, Auraiya</p>
+            <p><strong>Mobile:</strong> +91 7817861450</p>
+            <p><strong>Timing:</strong> 9:00 AM - 8:30 PM</p>
+        </div>
+        <div>
+            <a href="tel:7817861450" class="cta-button">📞 Call Now</a>
+            <br>
+            <a href="https://wa.me/917817861450" class="cta-button" style="background: #25d366; color: white; margin-top: 10px;">💬 WhatsApp Us</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Dixit Hardware, Dibiyapur. All Rights Reserved.</p>
+    <p><small>With Quality & Trust...</small></p>
+</footer>
+
+</body>
+</html>
